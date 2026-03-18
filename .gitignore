@@ -1,0 +1,5 @@
+processor*/
+postProcessing/
+*.OpenFOAM
+*.foam
+log.*
